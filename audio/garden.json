@@ -1,0 +1,11 @@
+{
+  "name": "garden",
+  "says": "a temple garden in the afternoon: wind in the trees, a trickle of water, birds now and then",
+  "kind": "ambience",
+  "dur": 70,
+  "layers": [
+    { "sound": "wind/trees", "dur": 70, "gain": 0 },
+    { "sound": "stream/trickle", "dur": 70, "gain": -9, "lowpass": 6000 },
+    { "sound": "chirp/robin", "gain": -8, "at": 2.5, "events": { "count": 10, "gap": 6.5, "loose": 0.7, "softer": 0.5 } }
+  ]
+}

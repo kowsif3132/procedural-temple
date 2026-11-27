@@ -1,0 +1,12 @@
+{
+  "name": "temple_bell",
+  "says": "a deep temple bell struck with a wooden log",
+  "space": "cathedral",
+  "dur": 9,
+  "layers": [
+    { "sound": "knock/desk", "pitch": -14, "gain": -5, "lowpass": 900 },
+    { "sound": "gong/hit", "pitch": -8, "gain": 0, "lowpass": 2500, "at": 0.01 },
+    { "source": "sine", "hz": 98, "dur": 8.5, "gain": -11, "decay": 5, "at": 0.02 },
+    { "source": "sine", "hz": 147, "dur": 7, "gain": -17, "decay": 4, "at": 0.02 }
+  ]
+}

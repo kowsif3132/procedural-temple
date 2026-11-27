@@ -1,0 +1,11 @@
+{
+  "name": "drone",
+  "says": "a low soft drone on D under the whole film",
+  "kind": "ambience",
+  "dur": 68,
+  "layers": [
+    { "source": "sine", "hz": 73.42, "dur": 68, "gain": -4, "fade_in": 4, "fade_out": 5 },
+    { "source": "sine", "hz": 110, "dur": 68, "gain": -12, "fade_in": 6, "fade_out": 5 },
+    { "source": "noise", "color": "brown", "dur": 68, "lowpass": 220, "gain": -24, "fade_in": 4, "fade_out": 5 }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "wind_bells",
+  "says": "small bronze wind bells clinking now and then in a breeze",
+  "kind": "ambience",
+  "space": "room",
+  "dur": 70,
+  "layers": [
+    { "sound": "bell/desk", "pitch": -6, "cut": [0, 2.2], "lowpass": 4500, "events": { "count": 32, "gap": 2.1, "loose": 0.8, "softer": 0.4 } },
+    { "sound": "glass/clink", "pitch": -10, "gain": -12, "at": 0.9, "events": { "count": 19, "gap": 3.5, "loose": 0.8, "softer": 0.5 } }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+final/
+*.zip
+# notes for other AIs, with local paths
+HANDOFF.md
+# large sound beds: rebuilt with earshot from the .json recipes next to them
+audio/drone.wav
+audio/garden.wav
+audio/wind_bells.wav
+audio/score.wav
+audio/try_*.wav
